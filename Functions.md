@@ -1,3 +1,5 @@
+## fmod_init
+
 | Argument | Type |
 | - | - |
 | numberofchannels | Double |
