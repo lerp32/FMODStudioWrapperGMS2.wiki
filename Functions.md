@@ -1,4 +1,4 @@
-## fmod_init
+# fmod_init
 
 | Argument | Type |
 | - | - |
