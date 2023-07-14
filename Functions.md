@@ -1,10 +1,11 @@
+# Initialization Functions
 # fmod_init
 
 | Arguments | Argument Type |
 | - | - |
 | numberofchannels | Double |
 
-Initializer Function, Should only be ran once.
+Initializer Function, required to be ran at least once for the extension to work.
 
 # fmod_loadBank
 
