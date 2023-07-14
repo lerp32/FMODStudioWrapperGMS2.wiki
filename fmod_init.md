@@ -1,5 +1,3 @@
-# Arguments
-
 | Argument | Type |
 | - | - |
 | numberofchannels | Double |
