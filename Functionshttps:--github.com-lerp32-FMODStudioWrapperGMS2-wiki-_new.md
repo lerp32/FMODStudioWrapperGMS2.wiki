@@ -1,6 +1,6 @@
 # fmod_init
 
-| Argument | Type |
+| Arguments | Argument Type |
 | - | - |
 | numberofchannels | Double |
 
