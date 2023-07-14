@@ -29,4 +29,4 @@ Loads the specified `*.bank` file.
 | - | - |
 | None |  |
 
-Updates the FMOD System, required to be ran every frame for the the extension to work
+Updates the FMOD System, required to be ran every frame for the the extension to work.
