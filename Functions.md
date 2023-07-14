@@ -12,4 +12,4 @@ Initializer Function, Should only be ran once.
 | - | - |
 | path | String |
 
-Loads the specified `.bank` file.
+Loads the specified `*.bank` file.
