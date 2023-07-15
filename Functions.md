@@ -19,7 +19,7 @@ Initializes channels. Required to be executed at least once for the extension to
 
 | Arguments | Argument Type |
 | - | - |
-| path | Double |
+| path | String |
 
 Loads the specified `*.bank` file.
 
@@ -27,7 +27,7 @@ Loads the specified `*.bank` file.
 
 | Arguments | Argument Type |
 | - | - |
-| path | Double |
+| bank_handle | Double |
 
 Loads Sample data from the specified `*.bank` file.
 
@@ -76,6 +76,50 @@ Sets the specified local parameter to the given value.
 | parameter_name | String |
 
 Gets the value the specified local parameter is set to.
+
+# Bus Functions
+
+### fmod_getBus
+
+| Arguments | Argument Type |
+| - | - |
+| bus_path | String |
+
+Gets the ID of the given bus.
+
+### fmod_bus_getVolume
+
+| Arguments | Argument Type |
+| - | - |
+| bus_handle | Double |
+
+Gets the buses volume.
+
+### fmod_bus_setVolume
+
+| Arguments | Argument Type |
+| - | - |
+| bus_handle | Double |
+| volume | Double |
+
+Sets the buses volume.
+
+### fmod_bus_getMute
+
+| Arguments | Argument Type |
+| - | - |
+| bus_handle | String |
+
+Gets if the specified bus is muted.
+
+### fmod_bus_setMute
+
+| Arguments | Argument Type |
+| - | - |
+| bus_handle | String |
+| mute | Double |
+
+Mutes or unmutes the specified bus.
 
 # Helper Scripts
 
