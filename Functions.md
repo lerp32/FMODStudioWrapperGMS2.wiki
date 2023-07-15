@@ -19,9 +19,17 @@ Initializes channels. Required to be executed at least once for the extension to
 
 | Arguments | Argument Type |
 | - | - |
-| path | String |
+| path | Double |
 
 Loads the specified `*.bank` file.
+
+### fmod_bank_loadSampleData
+
+| Arguments | Argument Type |
+| - | - |
+| path | Double |
+
+Loads Sample data from the specified `*.bank` file.
 
 ### fmod_update
 
