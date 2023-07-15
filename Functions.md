@@ -1,4 +1,4 @@
-# Initialization Functions
+# FMOD System Functions
 ### fmod_create
 
 | Arguments | Argument Type |
