@@ -57,6 +57,26 @@ Creates an event instance. Meant to be ran once.
 
 Plays an event instance.
 
+### fmod_event_setParameter
+
+| Arguments | Argument Type |
+| - | - |
+| handle | Double |
+| parameter_name | String |
+| value | Double |
+| ignoreseekspeed | Double |
+
+Sets the specified local parameter to the given value.
+
+### fmod_event_getParameter
+
+| Arguments | Argument Type |
+| - | - |
+| handle | Double |
+| parameter_name | String |
+
+Gets the value the specified local parameter is set to.
+
 # Helper Scripts
 
 ### event_play_oneshot
