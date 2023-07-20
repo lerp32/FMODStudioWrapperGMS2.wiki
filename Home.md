@@ -4,4 +4,7 @@ FMOD Studio Bindings for GMS2, focused on opening bank files. Can be used in Win
 # Usage
 
 # Compiling
-Note to self: You need the "Desktop development with C++" workload and Visual Studio 2022. Write about this tomorrow when it isn't 4 AM.
+### Windows Dependencies
+Windows 10 or above.
+[Visual Studio 2022.](https://visualstudio.microsoft.com/downloads/)
+the "Desktop development with C++" workload from the Visual Studio Installer.
